@@ -35,20 +35,14 @@ than the other two.
 
 ## Reproducible release
 
-The exact scripts submitted with each paper version are also stored in the
-root `anc/` directory of that version's arXiv source package.  arXiv's copy is
-the immutable record for the corresponding paper version.  This repository is
-the readable development home for the same files and any later corrections.
-
-Before publishing the repository, create a release tag such as `v1.0-arxiv`
-from the exact commit uploaded with arXiv.  Record the arXiv identifier in this
-README once assigned.
+This repository is the public release home for the exact scripts. Create a
+versioned GitHub release from the commit corresponding to each manuscript
+version so later corrections remain distinguishable.
 
 ## Citation
 
-Citation metadata are provided in [`CITATION.cff`](CITATION.cff).  Until the
-paper receives an arXiv identifier, cite the paper by title and identify the
-software release or commit used.
+Citation metadata are provided in [`CITATION.cff`](CITATION.cff). Cite the
+paper by title and identify the software release or commit used.
 
 ## License
 
